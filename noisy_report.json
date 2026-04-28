@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-04-28T16:23:03.859225",
+  "functions_scanned": 1,
+  "noisy_neighbours": [],
+  "warnings": [
+    "ai-morning-bot"
+  ],
+  "metrics": {
+    "ai-morning-bot": {
+      "invocations": 1,
+      "errors": 0,
+      "throttles": 0,
+      "avg_duration_ms": 7304.75
+    }
+  }
+}
